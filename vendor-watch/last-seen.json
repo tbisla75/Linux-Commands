@@ -1,0 +1,44 @@
+{
+  "htcondor": {
+    "candidate_notes": [],
+    "id": "htcondor",
+    "published_at": "2026-11-12T22:56:42Z",
+    "source": "https://api.github.com/repos/htcondor/htcondor/releases/latest",
+    "status": "OK",
+    "url": "https://github.com/htcondor/htcondor/releases/tag/v26.1.0",
+    "version": "v26.1.0"
+  },
+  "kernel": {
+    "id": "kernel",
+    "published_at": "",
+    "source": "https://www.kernel.org/",
+    "status": "OK",
+    "url": "https://www.kernel.org/",
+    "version": "sha256:d56ea8fe77dd6c82353b"
+  },
+  "redhat": {
+    "id": "redhat",
+    "published_at": "",
+    "source": "https://access.redhat.com/security/security-updates/",
+    "status": "OK",
+    "url": "https://access.redhat.com/security/security-updates/",
+    "version": "sha256:30bdb2ffc9201f371b74"
+  },
+  "slurm": {
+    "candidate_notes": [],
+    "id": "slurm",
+    "published_at": "2026-11-24T20:58:55Z",
+    "source": "https://api.github.com/repos/SchedMD/slurm/releases/latest",
+    "status": "OK",
+    "url": "https://github.com/SchedMD/slurm/releases/tag/slurm-26-11-0-1",
+    "version": "slurm-26-11-0-1"
+  },
+  "ubuntu": {
+    "id": "ubuntu",
+    "published_at": "",
+    "source": "https://ubuntu.com/security/notices",
+    "status": "OK",
+    "url": "https://ubuntu.com/security/notices",
+    "version": "sha256:30a6316ddbb783dc5745"
+  }
+}
